@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humanoid Robotics Textbook</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>A Comprehensive Guide to Humanoid Robotics</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#chapter1">Chapter 1: Introduction</a></li>
+            <li><a href="#chapter2">Chapter 2: Anatomy and Kinematics</a></li>
+            <li><a href="#chapter3">Chapter 3: Sensing and Perception</a></li>
+            <li><a href="#chapter4">Chapter 4: Locomotion and Motion Planning</a></li>
+            <li><a href="#chapter5">Chapter 5: Human-Robot Interaction</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="chapter1">
+            <h2>Chapter 1: Introduction to Humanoid Robotics</h2>
+            <h3>What is a Humanoid Robot?</h3>
+            <p>A humanoid robot is a robot with its body shape built to resemble the human body. The design may be for functional purposes, such as interacting with human tools and environments, for experimental purposes, such as the study of bipedal locomotion, or for other purposes. In general, humanoid robots have a torso, a head, two arms, and two legs, though some forms of humanoid robots may model only part of the body, for example, from the waist up. Some humanoid robots also have heads designed to replicate human facial features such as eyes and mouths.</p>
+            <h3>A Brief History of Humanoid Robotics</h3>
+            <p>The quest to create machines in the likeness of humans is a concept that has fascinated inventors and storytellers for centuries. The modern era of humanoid robotics began in the latter half of the 20th century. One of the earliest pioneers was Waseda University in Japan, which initiated the WABOT project in 1970. WABOT-1 was the first full-scale humanoid robot, capable of communicating in Japanese, measuring distances and directions to objects using external receptors, and gripping and transporting objects with hands.</p>
+            <p>The 1990s saw significant advancements with Honda's P-series of robots, culminating in the groundbreaking ASIMO (Advanced Step in Innovative Mobility) in 2000. ASIMO could walk, run, and interact with its environment in ways previously unseen. In recent years, companies like Boston Dynamics have pushed the boundaries of dynamic locomotion with robots like Atlas, demonstrating incredible feats of balance and agility.</p>
+            <h3>Why Build Humanoid Robots?</h3>
+            <ul>
+                <li><strong>Assisting Humans:</strong> Humanoid robots are envisioned as assistants in various settings, including homes for the elderly, hospitals, and hazardous environments. Their human-like form allows them to use tools and navigate spaces designed for people.</li>
+                <li><strong>Research and Exploration:</strong> Humanoids serve as valuable platforms for research in fields like biomechanics, neuroscience, and artificial intelligence. They can also be used for exploration in environments that are dangerous or inaccessible to humans, such as space or disaster sites.</li>
+                <li><strong>Entertainment and Education:</strong> Humanoid robots can be engaging educational tools and entertainers, capturing the public's imagination and inspiring future generations of scientists and engineers.</li>
+            </ul>
+            <h3>The Core Challenges</h3>
+            <ul>
+                <li><strong>Bipedal Locomotion:</strong> Replicating the stability and efficiency of human walking and running is notoriously difficult.</li>
+                <li><strong>Sensing and Perception:</strong> Equipping robots with the ability to perceive and understand the complex and dynamic world around them is a major hurdle.</li>
+                <li><strong>Power and Energy:</strong> Providing a long-lasting and lightweight power source that can sustain the high energy demands of a humanoid robot remains a significant challenge.</li>
+                <li><strong>Human-Robot Interaction:</strong> Designing robots that can interact with humans in a safe, intuitive, and socially acceptable manner is crucial for their widespread adoption.</li>
+            </ul>
+        </section>
+        <section id="chapter2">
+            <h2>Chapter 2: Anatomy and Kinematics of Humanoid Robots</h2>
+            <h3>The Human Body as a Blueprint</h3>
+            <p>The human body is a marvel of biological engineering, and it serves as the primary inspiration for the design of humanoid robots. The skeletal structure provides support, while the muscular system allows for a wide range of movements. Humanoid robots aim to replicate this functionality through a combination of rigid links (bones) and actuated joints (muscles).</p>
+            <h3>Degrees of Freedom (DOF)</h3>
+            <p>A key concept in robotics is the "degree of freedom" (DOF), which refers to the number of independent parameters that define the robot's configuration. Each joint in a robot typically has one or more DOFs. A human arm has about 7 DOFs, allowing for a high degree of dexterity. Humanoid robots are often designed with a high number of DOFs to mimic this flexibility. A typical humanoid robot may have 20 to 30 DOFs, distributed among its limbs, torso, and neck.</p>
+            <h3>Kinematic Structure</h3>
+            <ul>
+                <li><strong>Forward Kinematics:</strong> This involves calculating the position and orientation of the robot's end-effector (e.g., its hand or foot) given the angles of all its joints. It's a relatively straightforward calculation that allows the robot to know where its limbs are in space.</li>
+                <li><strong>Inverse Kinematics:</strong> This is the reverse problem: calculating the required joint angles to place the end-effector in a desired position and orientation. Inverse kinematics is a much more complex problem, often with multiple or no solutions. It is essential for tasks like reaching for an object or taking a step to a specific location.</li>
+            </ul>
+            <h3>Common Humanoid Architectures</h3>
+            <ul>
+                <li><strong>Legs:</strong> Bipedal legs are the most defining feature. They are typically designed with a hip, knee, and ankle joint, each with multiple DOFs to allow for walking, running, and balancing.</li>
+                <li><strong>Arms:</strong> Arms are crucial for manipulation and interaction with the environment. They are usually equipped with a shoulder, elbow, and wrist, and are often a primary focus for research in grasping and object manipulation.</li>
+                <li><strong>Torso:</strong> The torso connects the limbs and often provides additional DOFs for bending and twisting, which are important for balance and reaching.</li>
+                <li><strong>Head:</strong> The head typically houses the robot's main perception sensors, such as cameras and microphones. It is often mounted on a pan-tilt neck to allow the robot to look around.</li>
+            </ul>
+        </section>
+        <section id="chapter3">
+            <h2>Chapter 3: Sensing and Perception in Humanoid Robotics</h2>
+            <h3>Proprioceptive Sensors: The Sense of Self</h3>
+            <ul>
+                <li><strong>Joint Encoders:</strong> These sensors measure the angle of each joint, providing the robot with information about its current posture.</li>
+                <li><strong>Inertial Measurement Units (IMUs):</strong> IMUs typically contain accelerometers and gyroscopes. They are used to measure the robot's orientation and angular velocity, which is crucial for maintaining balance.</li>
+            </ul>
+            <h3>Exteroceptive Sensors: The Sense of the World</h3>
+            <ul>
+                <li><strong>Vision:</strong> Cameras are the most common exteroceptive sensors, providing rich information about the environment. Stereo cameras can be used to perceive depth.</li>
+                <li><strong>Tactile Sensors:</strong> These sensors, often mounted on the robot's hands and feet, provide a sense of touch. They are important for grasping objects and for detecting the nature of the ground surface.</li>
+                <li><strong>Force-Torque Sensors:</strong> Located in the robot's wrists and ankles, these sensors measure the forces and torques exerted on the limbs. This information is vital for controlling interactions with the environment and for maintaining balance.</li>
+            </ul>
+            <h3>Sensor Fusion and World Modeling</h3>
+            <p>A robot's perception system must process and integrate information from its various sensors to build a coherent model of the world. This process, known as sensor fusion, allows the robot to form a more accurate and robust understanding of its environment than it could from any single sensor. The result of this process is a "world model," a representation of the environment that the robot can use for decision-making and action planning.</p>
+        </section>
+        <section id="chapter4">
+            <h2>Chapter 4: Humanoid Locomotion and Motion Planning</h2>
+            <h3>The Challenge of Bipedalism</h3>
+            <p>Bipedal locomotion is one of the most challenging aspects of humanoid robotics. Unlike wheeled or multi-legged robots, a bipedal robot is inherently unstable and must constantly work to maintain its balance.</p>
+            <h3>Static vs. Dynamic Stability</h3>
+            <ul>
+                <li><strong>Static Stability:</strong> A robot is statically stable if its center of gravity is always within its "support polygon" (the area formed by its points of contact with the ground). Early walking robots moved very slowly to maintain static stability.</li>
+                <li><strong>Dynamic Stability:</strong> Humans and advanced humanoid robots walk dynamically. During dynamic walking, the robot's center of gravity is allowed to move outside of the support polygon, and the robot relies on its momentum and future steps to stay upright.</li>
+            </ul>
+            <h3>The Zero Moment Point (ZMP)</h3>
+            <p>A key concept in bipedal locomotion is the Zero Moment Point (ZMP). The ZMP is the point on the.
+        </section>
+    </main>
+</body>
+</html>
